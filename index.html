@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Work portfolio showcasing AI-powered product design projects" />
+    <title>Work | ANGELA SONG</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        margin: 0;
+        background-color: #005bff;
+        color: white;
+        font-family: 'Space Mono', monospace;
+        overflow-x: hidden;
+      }
+      .font-pixel {
+        font-family: 'Silkscreen', cursive;
+      }
+      ::selection {
+        background: white;
+        color: #005bff;
+      }
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #005bff;
+        transition: background-color 0.8s ease-in-out;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.3);
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: rgba(255, 255, 255, 0.5);
+      }
+      
+      /* Dark mode scrollbar */
+      body.dark-mode ::-webkit-scrollbar-track {
+        background: #000000;
+      }
+      
+      /* Smooth transitions */
+      * {
+        transition-property: background-color, border-color, color;
+        transition-duration: 0.3s;
+        transition-timing-function: ease-in-out;
+      }
+      
+      /* System grid utility */
+      .system-grid {
+        background-image: 
+          linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+        background-size: 40px 40px;
+      }
+      
+      /* Red banner grid utility */
+      .system-grid-red {
+        background-image: 
+          linear-gradient(rgba(0, 0, 0, 0.2) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(0, 0, 0, 0.2) 1px, transparent 1px),
+          linear-gradient(45deg, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
+        background-size: 40px 40px, 40px 40px, 56px 56px;
+      }
+      
+      /* Hide scrollbar for mission list */
+      .mission-scroll {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .mission-scroll::-webkit-scrollbar {
+        display: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@react-three/fiber": "https://esm.sh/@react-three/fiber@^9.5.0",
+    "@react-three/drei": "https://esm.sh/@react-three/drei@^10.7.7",
+    "three": "https://esm.sh/three@^0.182.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

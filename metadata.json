@@ -1,0 +1,8 @@
+{
+  "name": "Angela Song - Work",
+  "description": "Work portfolio showcasing AI-powered product design projects, featuring immersive 3D scenes and interactive systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
